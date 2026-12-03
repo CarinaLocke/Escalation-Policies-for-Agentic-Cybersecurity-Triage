@@ -1,0 +1,15 @@
+{
+  "seed": 20261203,
+  "cases_per_condition": 800,
+  "actionable_per_condition": 160,
+  "conditions": {
+    "complete": [0.94, 0.02],
+    "incomplete": [0.55, 0.04],
+    "conflicting": [0.63, 0.25]
+  },
+  "signal_probabilities": {
+    "actionable": [0.12, 0.38, 0.50],
+    "benign": [0.63, 0.29, 0.08]
+  },
+  "experiment_cutoff": "2026-12-03"
+}

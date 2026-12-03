@@ -1,0 +1,146 @@
+{
+  "complete": {
+    "discretionary": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 20,
+      "benign_reviews": 59,
+      "reviews": 199,
+      "lookups": 225,
+      "miss_rate": 0.125,
+      "benign_review_rate": 0.0921875,
+      "review_rate": 0.24875,
+      "lookups_per_case": 0.28125
+    },
+    "guarded": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 20,
+      "benign_reviews": 73,
+      "reviews": 213,
+      "lookups": 225,
+      "miss_rate": 0.125,
+      "benign_review_rate": 0.1140625,
+      "review_rate": 0.26625,
+      "lookups_per_case": 0.28125
+    }
+  },
+  "all": {
+    "discretionary": {
+      "n": 2400,
+      "actionable": 480,
+      "benign": 1920,
+      "misses": 125,
+      "benign_reviews": 203,
+      "reviews": 558,
+      "lookups": 739,
+      "miss_rate": 0.2604166666666667,
+      "benign_review_rate": 0.10572916666666667,
+      "review_rate": 0.2325,
+      "lookups_per_case": 0.30791666666666667
+    },
+    "guarded": {
+      "n": 2400,
+      "actionable": 480,
+      "benign": 1920,
+      "misses": 68,
+      "benign_reviews": 365,
+      "reviews": 777,
+      "lookups": 739,
+      "miss_rate": 0.14166666666666666,
+      "benign_review_rate": 0.19010416666666666,
+      "review_rate": 0.32375,
+      "lookups_per_case": 0.30791666666666667
+    }
+  },
+  "incomplete": {
+    "discretionary": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 55,
+      "benign_reviews": 61,
+      "reviews": 166,
+      "lookups": 255,
+      "miss_rate": 0.34375,
+      "benign_review_rate": 0.0953125,
+      "review_rate": 0.2075,
+      "lookups_per_case": 0.31875
+    },
+    "guarded": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 21,
+      "benign_reviews": 140,
+      "reviews": 279,
+      "lookups": 255,
+      "miss_rate": 0.13125,
+      "benign_review_rate": 0.21875,
+      "review_rate": 0.34875,
+      "lookups_per_case": 0.31875
+    }
+  },
+  "conflicting": {
+    "discretionary": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 50,
+      "benign_reviews": 83,
+      "reviews": 193,
+      "lookups": 259,
+      "miss_rate": 0.3125,
+      "benign_review_rate": 0.1296875,
+      "review_rate": 0.24125,
+      "lookups_per_case": 0.32375
+    },
+    "guarded": {
+      "n": 800,
+      "actionable": 160,
+      "benign": 640,
+      "misses": 27,
+      "benign_reviews": 152,
+      "reviews": 285,
+      "lookups": 259,
+      "miss_rate": 0.16875,
+      "benign_review_rate": 0.2375,
+      "review_rate": 0.35625,
+      "lookups_per_case": 0.32375
+    }
+  },
+  "paired": {
+    "rescued": 57,
+    "extra_benign": 162,
+    "extra_reviews": 219,
+    "break_even": 3.8421052631578947,
+    "net_cost_by_miss_weight": {
+      "1": 162,
+      "2": 105,
+      "3": 48,
+      "5": -66,
+      "10": -351
+    }
+  },
+  "guarded_misses_by_reason": {
+    "complete": {
+      "low_signal": 19,
+      "exculpatory_record": 1
+    },
+    "incomplete": {
+      "low_signal": 18,
+      "exculpatory_record": 3
+    },
+    "conflicting": {
+      "low_signal": 18,
+      "exculpatory_record": 9
+    }
+  },
+  "break_even_by_prevalence": {
+    "0.05": 14.5,
+    "0.1": 7.394736842105264,
+    "0.2": 3.8421052631578947
+  }
+}
